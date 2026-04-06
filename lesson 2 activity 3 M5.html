@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Static Method</h1>
+    <p id="one"></p>
+    <p id="two"></p>
+    <p id="three"></p>
+    <script>
+        class Static {
+            constructor(name) {
+                this.studentname = name;
+            }
+            static hello() {
+                return "Hello!";
+            }
+            static welcome(x) {
+                return "Welcome" + x.studentname;
+            }
+            hi() {
+                return "Hi" + this.studentname;
+            }
+        }
+        document.getElementById("one").innerHTML = Static.hello();
+        names = new Static(" Samuel");
+        document.getElementById("two").innerHTML = Static.welcome(names);
+        document.getElementById("three").innerHTML = names.hi();
+
+    </script>
+</body>
+</html>
